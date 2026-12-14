@@ -1,0 +1,49 @@
+{
+  "name": "esprpass-dpp-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency GS1 Digital Link URI, GTIN-14 Mod-10 checksum, and EU Digital Product Passport (ESPR 2024/1781, Machinery 2023/1230, CPR 2024/3110, Battery 2023/1542) readiness validator & CLI.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "bin": {
+    "esprpass-validate": "./bin/cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "bin/cli.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "eu-dpp",
+    "digital-product-passport",
+    "espr",
+    "2024-1781",
+    "battery-passport",
+    "2023-1542",
+    "machinery-regulation",
+    "2023-1230",
+    "cpr",
+    "gs1-digital-link",
+    "gtin-14",
+    "json-ld"
+  ],
+  "homepage": "https://esprpass.com/en/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/caliperstack/esprpass-dpp-validator.git"
+  },
+  "bugs": {
+    "url": "https://esprpass.com/en/#readiness-checker"
+  },
+  "author": "ESPRPass <support@esprpass.com> (https://esprpass.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

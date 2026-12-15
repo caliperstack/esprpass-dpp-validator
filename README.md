@@ -1,5 +1,7 @@
 # esprpass-dpp-validator
 
+[![CI](https://github.com/caliperstack/esprpass-dpp-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/caliperstack/esprpass-dpp-validator/actions/workflows/ci.yml)
+
 Zero-dependency **GS1 Digital Link URI**, **GTIN-14 Mod-10 checksum**, and **EU Digital Product Passport (DPP)** payload validator for Node.js (`>= 18`) and CI/CD pipelines.
 
 Built by **[ESPRPass](https://esprpass.com/en/)** — Self-Serve EU Digital Product Passports & Machinery Digital Instructions QR Hosting across 25 European languages (`€0` Sandbox · `€39` Starter SME).
